@@ -3,7 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.9.34701.34
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gerenciamento", "gerenciamento\gerenciamento.csproj", "{4AD60B76-4A87-428C-8B6E-69BACC877D46}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "gerenciamento", "gerenciamento\gerenciamento.csproj", "{4AD60B76-4A87-428C-8B6E-69BACC877D46}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "SistemaInstalador", "SistemaInstalador\SistemaInstalador.vdproj", "{4293B254-7AB4-463A-9B2A-132D7FA65D9C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,8 @@ Global
 		{4AD60B76-4A87-428C-8B6E-69BACC877D46}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4AD60B76-4A87-428C-8B6E-69BACC877D46}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4AD60B76-4A87-428C-8B6E-69BACC877D46}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4293B254-7AB4-463A-9B2A-132D7FA65D9C}.Debug|Any CPU.ActiveCfg = Debug
+		{4293B254-7AB4-463A-9B2A-132D7FA65D9C}.Release|Any CPU.ActiveCfg = Release
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "w4ZT/0/iaajonDj2HqNZeS2bpRlNdLEIaoGsOlbSadh/+du1MbloqMI6uOKTlzsMdCm8j8AfY2MwkP1UG+JLKg==",
+  "dgSpecHash": "sMv27kHPy8FQFiUWTouawQUt+Ghr4GvtQBbB22icv1Yfh92GAt0Au10kqq4WDUhRFZTGPqbNPKRQuNFFXR89Sg==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Aluno\\Documents\\GitHub\\gerenciamento\\gerenciamento\\gerenciamento\\gerenciamento\\gerenciamento.csproj",
+  "projectFilePath": "C:\\Users\\Aluno\\Documents\\GitHub\\meu-gerenciamento\\gerenciamento\\gerenciamento\\gerenciamento.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Aluno\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
     "C:\\Users\\Aluno\\.nuget\\packages\\bouncycastle\\1.8.9\\bouncycastle.1.8.9.nupkg.sha512",
